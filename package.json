@@ -1,7 +1,7 @@
 {
   "name": "td-colors-names",
   "version": "1.0.0",
-  "description": "",
+  "description": "A TypeScript library of popular brand color constants and a typed brand color palette.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
@@ -13,13 +13,15 @@
     "format:check": "prettier --check \"src/**/*.ts\" \"tests/**/*.ts\""
   },
   "keywords": [
+    "brand-colors",
+    "brand-constants",
     "colors",
     "typescript",
     "css-colors",
     "hex-colors",
-    "brands-colors",
     "color-constants",
-    "type-safe"
+    "type-safe",
+    "ui-design"
   ],
   "author": "Jarosław Tusiński",
   "license": "MIT",
